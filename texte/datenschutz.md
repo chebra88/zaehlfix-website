@@ -32,6 +32,7 @@ Wir verwenden **keine Werbung, kein Tracking, keine Analyse-Tools und keine Cook
 ## 4. Wer die Daten bekommt
 - **Ihr Vermieter bzw. Ihre Mieter:** Mieter sehen nur ihre eigene Wohnung und ihren eigenen Kostenanteil. Der Vermieter sieht die Daten aller Wohnungen seines Hauses.
 - **Hosting:** Supabase Inc. (USA), Server in Frankfurt am Main (Amazon Web Services, Region eu-central-1). Mit Supabase besteht ein Auftragsverarbeitungsvertrag mit EU-Standardvertragsklauseln, weil ein Zugriff aus den USA nicht ausgeschlossen ist.
+- **Datensicherung:** Jede Nacht wird eine Sicherungskopie der Datenbank erstellt, mit AES-256 verschlüsselt und dann bei GitHub Inc. (USA) für 30 Tage abgelegt. Den Schlüssel hat nur Zählfix; GitHub kann die Daten nicht lesen. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert.
 - **Push-Dienst:** Apple Push Notification Service bzw. Firebase Cloud Messaging (Google), nur der Push-Token und der Mitteilungstext. Die Mitteilungen werden über den Dienst Expo (650 Industries Inc., USA) an Apple bzw. Google weitergeleitet. Google und Apple sind nach dem EU-US Data Privacy Framework zertifiziert; mit Expo gelten EU-Standardvertragsklauseln.
 - **E-Mail-Versand** (Anmelde-Codes, Abrechnung als PDF): Sendinblue SAS (Brevo), Paris, Frankreich, Server in der EU. Mit Brevo besteht ein Auftragsverarbeitungsvertrag.
 - **App Store / Google Play** für Kauf und Abrechnung der Abos (eigene Datenschutzerklärungen von Apple und Google).
@@ -41,6 +42,7 @@ Wir verwenden **keine Werbung, kein Tracking, keine Analyse-Tools und keine Cook
 - Konto: bis zur Löschung durch Sie. Vermieter-Konten ohne Abo: 12 Monate nach Ende der Testphase bzw. des Abos, danach werden das Konto und alle Daten des Hauses gelöscht (mit Warnungen vorher, siehe Nutzungsbedingungen Nr. 4).
 - Rechnungsdaten zum Abo: 8 bzw. 10 Jahre (steuerliche Pflicht).
 - Server-Protokolle: 7 Tage.
+- Sicherungskopien: 30 Tage, danach werden sie automatisch gelöscht.
 
 ## 6. Ihre Rechte
 Sie haben das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Eine Einwilligung können Sie jederzeit widerrufen (Art. 7 Abs. 3 DSGVO).

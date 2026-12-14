@@ -68,7 +68,7 @@ Zählfix stellt dem Vermieter auf Anfrage alle Informationen zur Verfügung, die
 | Zugriff auf Daten | Zugriffsregeln direkt in der Datenbank (Row Level Security): Vermieter sehen nur ihre Häuser, Mieter nur ihre Wohnung. Fotos in privatem Speicher, nur mit zeitlich begrenztem Link abrufbar |
 | Weitergabe | Verschlüsselte Übertragung (TLS) zwischen App und Server; QR-Einladungen enthalten keine Personendaten, nur einen einmal nutzbaren Schlüssel mit 14 Tagen Gültigkeit |
 | Eingabekontrolle | Jeder Zählerstand speichert, wer ihn eingetragen hat und wann; Mieter können nur Werte des laufenden Monats ändern |
-| Verfügbarkeit | Regelmäßige Sicherung der Datenbank, Speicherung in der EU |
+| Verfügbarkeit | Nächtliche Sicherung der Datenbank, vor dem Ablegen mit AES-256 verschlüsselt (Schlüssel nur beim Betreiber), 30 Tage aufbewahrt; Speicherung der Live-Daten in der EU |
 | Trennung | Daten verschiedener Vermieter liegen logisch getrennt und sind über die Zugriffsregeln voneinander abgeschirmt |
 | Datensparsamkeit | Kein Tracking, keine Werbung, keine Analyse-Dienste; Server-Protokolle nach 7 Tagen gelöscht |
 | Überprüfung | Sicherheitsprüfung bei jeder Änderung der Datenbank-Regeln; Sicherheitshinweise des Hosting-Anbieters werden regelmäßig geprüft |
@@ -82,5 +82,6 @@ Zählfix stellt dem Vermieter auf Anfrage alle Informationen zur Verfügung, die
 | Google Ireland Ltd. / Google LLC (Firebase Cloud Messaging) | Push-Erinnerungen auf Android | EU/USA | EU-US Data Privacy Framework |
 | Apple Distribution International Ltd. (Apple Push Notification Service) | Push-Erinnerungen auf iPhone | EU/USA | EU-US Data Privacy Framework |
 | 650 Industries Inc. (Expo), USA | Weiterleitung der Push-Mitteilungen an Apple und Google | USA | EU-Standardvertragsklauseln |
+| GitHub Inc., USA | Aufbewahrung der nächtlichen Datensicherung (30 Tage) | USA | EU-US Data Privacy Framework; die Sicherung ist vorher verschlüsselt, GitHub hat keinen Schlüssel |
 
 Push-Dienste erhalten nur den Push-Token und den Text der Erinnerung, keine Zählerstände.
