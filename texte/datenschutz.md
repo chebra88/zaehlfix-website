@@ -34,7 +34,7 @@ Wir verwenden **keine Werbung, kein Tracking, keine Analyse-Tools und keine Cook
 - **Hosting:** Supabase Inc. (USA), Server in Frankfurt am Main (Amazon Web Services, Region eu-central-1). Mit Supabase besteht ein Auftragsverarbeitungsvertrag mit EU-Standardvertragsklauseln, weil ein Zugriff aus den USA nicht ausgeschlossen ist.
 - **Datensicherung:** Jede Nacht wird eine Sicherungskopie der Datenbank erstellt, mit AES-256 verschlüsselt und dann bei GitHub Inc. (USA) für 30 Tage abgelegt. Den Schlüssel hat nur Zählfix; GitHub kann die Daten nicht lesen. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert.
 - **Push-Dienst:** Apple Push Notification Service bzw. Firebase Cloud Messaging (Google), nur der Push-Token und der Mitteilungstext. Die Mitteilungen werden über den Dienst Expo (650 Industries Inc., USA) an Apple bzw. Google weitergeleitet. Google und Apple sind nach dem EU-US Data Privacy Framework zertifiziert; mit Expo gelten EU-Standardvertragsklauseln.
-- **E-Mail-Versand** (Anmelde-Codes, Abrechnung als PDF): Sendinblue SAS (Brevo), Paris, Frankreich, Server in der EU. Mit Brevo besteht ein Auftragsverarbeitungsvertrag.
+- **E-Mail-Versand** (Anmelde-Codes, Abrechnung als PDF): Sendinblue SAS (Brevo), Paris, Frankreich, Server in der EU. Mit Brevo besteht ein Auftragsverarbeitungsvertrag. Die Messung von Öffnungen und Klicks ist bei Brevo ausgeschaltet; wir versenden keine Newsletter oder Werbe-E-Mails.
 - **App Store / Google Play** für Kauf und Abrechnung der Abos (eigene Datenschutzerklärungen von Apple und Google).
 
 ## 5. Wie lange wir speichern
