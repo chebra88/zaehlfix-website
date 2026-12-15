@@ -8,7 +8,7 @@
   --bg:#fff;--ink:#121417;--mut:#5d6570;--card:#f2f4f7;--line:#dde2e8;
   --pri:#0c7480;--onpri:#fff;--cold:#1d63ed;--warm:#c2360f;--ok:#14804a;
   --head1:#0e7f8c;--head2:#0a4c56;--fix:#13a3b4;
-  --r:18px;--w:1080px;
+  --r:18px;--w:1240px;
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){
@@ -179,3 +179,7 @@ th{background:var(--card);font-weight:700}
 .pl{display:flex;justify-content:space-between}
 .pbig{font:800 22px Sora,sans-serif;color:#14804a}
 @media (prefers-color-scheme:dark){.ph{box-shadow:0 0 0 1px #2f4448,0 24px 50px rgba(0,0,0,.5)}}
+/* Große Bildschirme: alles etwas größer, damit die Seite den Platz nutzt */
+@media (min-width:1600px){body{zoom:1.15}}
+@media (min-width:2000px){body{zoom:1.35}}
+@media (min-width:2400px){body{zoom:1.6}}
