@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://zaehlfix.de/assets/icon-512.png">
 <meta property="og:locale" content="de_DE">
 <link rel="preload" href="/assets/fonts/sora-latin-7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20261215d">
+<link rel="stylesheet" href="/assets/style.css?v=20261215e">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -80,15 +80,21 @@
   <details><summary>Ist Zählfix für Mieter kostenlos?</summary><p>Ja. Mieter zahlen nie etwas. Sie bekommen einen QR-Code vom Vermieter und können sofort ablesen.</p></details><details><summary>Muss ich für den Test Zahlungsdaten angeben?</summary><p>Nein. Die 30 Tage Test laufen ohne Karte oder Konto. Danach geht nichts automatisch in ein Abo über. Ihre Daten bleiben lesbar, bis Sie sich entscheiden.</p></details><details><summary>Wie wird der Preis berechnet?</summary><p>Nach der Zahl Ihrer Wohnungen in allen Häusern zusammen. Ein Haus mit 3 und eins mit 5 Wohnungen sind 8 Wohnungen, also die Stufe 6 bis 10. Wer jährlich zahlt, bekommt 2 Monate geschenkt.</p></details><details><summary>Wo liegen meine Daten?</summary><p>Auf Servern in Frankfurt am Main. Wir nutzen keine Werbung, kein Tracking und verkaufen keine Daten. Mieter sehen nur ihre eigene Wohnung.</p></details><details><summary>Ersetzt Zählfix meinen Messdienst oder Steuerberater?</summary><p>Zählfix hilft beim Sammeln der Zählerstände und beim Vorbereiten der Abrechnung. Für die rechtliche Richtigkeit der Abrechnung bleiben Sie als Vermieter verantwortlich. Eine Rechts- oder Steuerberatung bieten wir nicht.</p></details><details><summary>Wann gibt es die App?</summary><p>Zählfix ist gerade in der Testphase. Bald gibt es die App im App Store und bei Google Play. Schreiben Sie uns, wenn Sie beim Start Bescheid bekommen möchten.</p></details><details><summary>Wie lösche ich mein Konto?</summary><p>In der App unter „Rechtliches & Daten“ oder per E-Mail. Alles dazu steht auf der Seite <a href="/konto-loeschen/">Konto löschen</a>.</p></details>
 </div></section>
 
-<section class="cta"><div class="wrap">
+<section class="cta" id="kontakt"><div class="wrap">
   <h2>Fragen oder Interesse?</h2>
   <p>Schreiben Sie uns. Wir antworten schnell und persönlich.</p>
-  <a class="btn light" href="mailto:c.kalem.vertrieb@gmail.com?subject=Z%C3%A4hlfix">E-Mail schreiben</a>
+  <p class="mail"><a href="mailto:c.kalem.vertrieb@gmail.com?subject=Z%C3%A4hlfix">c.kalem.vertrieb@gmail.com</a></p>
+  <div class="btns cbtns"><a class="btn light" href="mailto:c.kalem.vertrieb@gmail.com?subject=Z%C3%A4hlfix">E-Mail schreiben</a><button class="btn ghost" type="button" id="copy" hidden>Adresse kopieren</button></div>
+  <p class="note" id="copied" role="status"></p>
 </div></section>
 </main>
 <footer class="foot"><div class="wrap">
   <span>© 2026 Zählfix · Cetin Kalem, Höchberg</span>
-  <nav aria-label="Rechtliches"><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/nutzungsbedingungen/">Nutzungsbedingungen</a><a href="/avv/">AV-Vertrag</a><a href="/konto-loeschen/">Konto löschen</a><a href="mailto:c.kalem.vertrieb@gmail.com">Kontakt</a></nav>
+  <nav aria-label="Rechtliches"><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/nutzungsbedingungen/">Nutzungsbedingungen</a><a href="/avv/">AV-Vertrag</a><a href="/konto-loeschen/">Konto löschen</a><a href="/#kontakt">Kontakt</a></nav>
 </div></footer>
+<script>
+{const b=document.getElementById('copy'),o=document.getElementById('copied');
+if(navigator.clipboard){b.hidden=false;b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('c.kalem.vertrieb@gmail.com');o.textContent='Adresse kopiert. Sie können sie jetzt in Ihrem E-Mail-Programm einfügen.'}catch(e){o.textContent='Kopieren ging nicht. Bitte die Adresse oben markieren und kopieren.'}})}}
+</script>
 </body>
 </html>
