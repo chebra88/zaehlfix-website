@@ -184,3 +184,7 @@ th{background:var(--card);font-weight:700}
 @media (min-width:2000px){body{zoom:1.35}}
 @media (min-width:2400px){body{zoom:1.6}}
 .hl{text-decoration:underline;text-decoration-color:#9ef0f7;text-decoration-thickness:.12em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+.hero-ph{width:300px;justify-self:center}
+.hero-ph .scr{height:620px;font-size:14px}
+.pno{color:#c2360f;font-weight:800}
+@media (max-width:820px){.hero-ph{display:none}}
