@@ -23,6 +23,7 @@ PAGES = [
     ("nutzungsbedingungen.md", "nutzungsbedingungen", "Nutzungsbedingungen"),
     ("avv.md", "avv", "Vertrag zur Auftragsverarbeitung"),
     ("konto-loeschen.md", "konto-loeschen", "Konto löschen"),
+    ("widerruf.md", "widerruf", "Widerrufsbelehrung"),
 ]
 
 
@@ -34,6 +35,8 @@ def inline(text: str) -> str:
     t = re.sub(r"(?<![\w.>/])(www\.[a-z0-9.-]+\.[a-z]{2,})", r'<a href="https://\1">\1</a>', t)
     t = re.sub(r"\b([\w.+-]+@[\w-]+\.[\w.]+\w)", r'<a href="mailto:\1">\1</a>', t)
     t = t.replace("zaehlfix.de/avv", '<a href="/avv/">zaehlfix.de/avv</a>')
+    t = t.replace("zaehlfix.de/widerruf", '<a href="/widerruf/">zaehlfix.de/widerruf</a>')
+    t = t.replace("reportaproblem.apple.com", '<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>')
     return t
 
 

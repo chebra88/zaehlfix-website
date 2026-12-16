@@ -8,7 +8,7 @@ Stand: [Datum der Veröffentlichung]
 Diese Bedingungen gelten für die Nutzung der App Zählfix, angeboten von Cetin Kalem, Am Klettenrain 14, 97204 Höchberg („Zählfix“). Sie gelten für Vermieter und Mieter.
 
 ## 2. Was Zählfix ist
-Zählfix ist ein Werkzeug, mit dem Vermieter Zählerstände sammeln, Kosten verteilen und eine Nebenkostenabrechnung vorbereiten. Zählfix bietet **keine Rechts- oder Steuerberatung**. Für die inhaltliche und rechtliche Richtigkeit der Abrechnung (z. B. Umlageschlüssel, Heizkostenverordnung, Fristen) bleibt der Vermieter verantwortlich. Hinweise in der App (z. B. zu Fristen) sind eine Hilfe ohne Gewähr.
+Zählfix ist ein Werkzeug, mit dem Vermieter Zählerstände sammeln, Kosten verteilen und eine Nebenkostenabrechnung vorbereiten. Dazu gehören insbesondere: Häuser und Wohnungen anlegen, Mieter per QR-Code einladen, monatliche Erinnerungen zum Ablesen, Zählerstände mit Foto, eine Abgaben-Checkliste, die Verteilung der Betriebskosten, die Jahresabrechnung in der App und als PDF sowie ein **Übergabe-Protokoll** für Ein- und Auszug, mit dem Zählerstände und Fotos bei der Wohnungsübergabe festgehalten werden. Zählfix bietet **keine Rechts- oder Steuerberatung**. Für die inhaltliche und rechtliche Richtigkeit der Abrechnung (z. B. Umlageschlüssel, Heizkostenverordnung, Fristen) bleibt der Vermieter verantwortlich. Hinweise in der App (z. B. zu Fristen) sind eine Hilfe ohne Gewähr.
 
 ## 3. Konto
 Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsdaten und QR-Codes sind vertraulich zu behandeln. Der Vermieter darf nur Mieter einladen, mit denen ein Mietverhältnis besteht.
@@ -22,7 +22,7 @@ Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsd
   - 3 bis 5 Wohnungen: 69 € pro Jahr oder 6,90 € pro Monat
   - 6 bis 10 Wohnungen: 119 € pro Jahr oder 11,90 € pro Monat
   - 11 bis 18 Wohnungen: 199 € pro Jahr oder 19,90 € pro Monat
-- Wer jährlich zahlt, spart damit 2 Monatsbeiträge.
+- Wer jährlich zahlt, bekommt 2 Monate geschenkt (12 Monate zum Preis von 10).
 - Maßgeblich ist die Summe der Wohnungen in allen Häusern des Vermieter-Kontos (z. B. Haus A mit 3 und Haus B mit 5 Wohnungen = 8 Wohnungen, Stufe 6 bis 10).
 - Steigt oder sinkt die Zahl der Wohnungen in eine andere Stufe, gilt der neue Preis ab der nächsten Verlängerung.
 - Ein Abo beginnt erst, wenn der Vermieter es ausdrücklich abschließt. Nach dem Kauf sind alle Funktionen sofort freigeschaltet, auch während der Testphase.
@@ -31,7 +31,7 @@ Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsd
 - **Löschung:** Wird innerhalb von 12 Monaten nach Beginn des Lesemodus kein Abo abgeschlossen, werden das Konto des Vermieters und alle Daten des Hauses gelöscht, auch die Zählerstände der Mieter. Der Vermieter wird vorher in der App und per E-Mail gewarnt, 60, 30 und 7 Tage sowie 1 Tag vor der Löschung. Die Mieter des Hauses werden 30 Tage vorher in der App informiert und können ihre eigenen Daten vorher herunterladen.
 - Die Datenauskunft (eigene Daten herunterladen) ist immer kostenlos, auch im Lesemodus.
 
-- **Widerrufsrecht und Erstattung:** Abos werden über den App Store (Apple) bzw. Google Play gekauft. Vertragspartner für den Kauf und die Zahlung ist dann Apple bzw. Google; es gelten deren Regeln zu Widerruf und Erstattung. Eine Erstattung beantragen Sie bei Apple über reportaproblem.apple.com bzw. bei Google über Ihren Bestellverlauf in Google Play. Bei Fragen helfen wir gern: c.kalem.vertrieb@gmail.com.
+- **Widerrufsrecht und Erstattung:** Abos werden über den App Store (Apple) bzw. Google Play gekauft. Vertragspartner für den Kauf und die Zahlung ist dann Apple bzw. Google; es gelten deren Regeln zu Widerruf und Erstattung. Eine Erstattung beantragen Sie bei Apple über reportaproblem.apple.com bzw. bei Google über Ihren Bestellverlauf in Google Play. Bei Fragen helfen wir gern: c.kalem.vertrieb@gmail.com. Mehr dazu in der Widerrufsbelehrung unter zaehlfix.de/widerruf.
 
 ## 5. Pflichten der Nutzer
 Nutzer geben nur zutreffende Daten ein, laden keine rechtswidrigen Inhalte hoch und fotografieren nur Zähler, keine Personen. Aushänge am Schwarzen Brett dürfen keine beleidigenden oder persönlichen Daten Dritter enthalten.
