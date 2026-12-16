@@ -221,3 +221,14 @@ section.alt .price,section.alt .card{background:var(--bg)}
 .tp .lock li::before{content:"";position:absolute;left:4px;top:10px;width:12px;height:9px;border-radius:2px;background:var(--mut)}
 .tp .lock li::after{content:"";position:absolute;left:6px;top:4px;width:6px;height:7px;border:2px solid var(--mut);border-bottom:0;border-radius:5px 5px 0 0}
 .free .small{font-size:14px;color:var(--mut);margin:0}
+
+/* Preise: Monat und Jahr je Karte (Entwurf B) */
+.gift{display:inline-block;white-space:nowrap;background:var(--warm);color:#fff;font:700 12px Figtree,sans-serif;padding:3px 10px;border-radius:99px}
+.pB .price{display:flex;flex-direction:column;gap:14px}
+.pB .row{position:relative;border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pB .row>span:first-child{color:var(--mut);font-size:15px}
+.pB .row b{font:800 22px Sora,sans-serif}
+.pB .row.y{border:2px solid var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--bg))}
+.pB .row.y .gift{position:absolute;top:-12px;right:14px}
+.pB .sub{font-size:14px;color:var(--mut);margin-top:-6px}
+@media (prefers-color-scheme:dark){.gift{color:#2a0800}}
