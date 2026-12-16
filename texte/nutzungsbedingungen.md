@@ -8,7 +8,7 @@ Stand: [Datum der Veröffentlichung]
 Diese Bedingungen gelten für die Nutzung der App Zählfix, angeboten von Cetin Kalem, Am Klettenrain 14, 97204 Höchberg („Zählfix“). Sie gelten für Vermieter und Mieter.
 
 ## 2. Was Zählfix ist
-Zählfix ist ein Werkzeug, mit dem Vermieter Zählerstände sammeln, Kosten verteilen und eine Nebenkostenabrechnung vorbereiten. Dazu gehören insbesondere: Häuser und Wohnungen anlegen, Mieter per QR-Code einladen, monatliche Erinnerungen zum Ablesen, Zählerstände mit Foto, eine Abgaben-Checkliste, die Verteilung der Betriebskosten, die Jahresabrechnung in der App und als PDF sowie ein **Übergabe-Protokoll** für Ein- und Auszug, mit dem Zählerstände und Fotos bei der Wohnungsübergabe festgehalten werden. Zählfix bietet **keine Rechts- oder Steuerberatung**. Für die inhaltliche und rechtliche Richtigkeit der Abrechnung (z. B. Umlageschlüssel, Heizkostenverordnung, Fristen) bleibt der Vermieter verantwortlich. Hinweise in der App (z. B. zu Fristen) sind eine Hilfe ohne Gewähr.
+Zählfix ist ein Werkzeug, mit dem Vermieter Zählerstände sammeln, Kosten verteilen und eine Nebenkostenabrechnung vorbereiten. Dazu gehören insbesondere: Häuser und Wohnungen anlegen, Mieter per QR-Code einladen, monatliche Erinnerungen zum Ablesen, Zählerstände mit Foto, eine Abgaben-Checkliste, die Verteilung der Betriebskosten, die Jahresabrechnung in der App und als PDF sowie ein **Übergabe-Protokoll** beim Mieterwechsel: ein kurzer Bericht mit den Zählerständen bei Aus- und Einzug. Es wird erstellt, bevor eine Wohnung entfernt wird, und ist immer kostenlos, auch in der Testphase. Zählfix bietet **keine Rechts- oder Steuerberatung**. Für die inhaltliche und rechtliche Richtigkeit der Abrechnung (z. B. Umlageschlüssel, Heizkostenverordnung, Fristen) bleibt der Vermieter verantwortlich. Hinweise in der App (z. B. zu Fristen) sind eine Hilfe ohne Gewähr.
 
 ## 3. Konto
 Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsdaten und QR-Codes sind vertraulich zu behandeln. Der Vermieter darf nur Mieter einladen, mit denen ein Mietverhältnis besteht.
@@ -16,7 +16,7 @@ Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsd
 ## 4. Preise, Testphase und Abo
 - Für **Mieter** ist Zählfix immer kostenlos.
 - **Testphase für Vermieter:** 30 Tage kostenlos, ohne Angabe von Zahlungsdaten. Die Testphase endet von selbst und geht **nicht** automatisch in ein kostenpflichtiges Abo über.
-- In der Testphase sind enthalten: Haus einrichten, bis zu 2 Wohnungen, Mieter per QR-Code einladen, Zählerstände erfassen lassen, Abgaben-Checkliste und Erinnerungen. Nur mit Abo: Jahresabrechnung senden (in der App und als PDF), mehr als 2 Wohnungen, Belege, Übergabe-Protokoll, Vorauszahlungs-Empfehlung. Gesperrte Funktionen sind in der App mit einem Schloss gekennzeichnet.
+- In der Testphase sind enthalten: Haus einrichten, bis zu 2 Wohnungen, Mieter per QR-Code einladen, Zählerstände erfassen lassen, Abgaben-Checkliste und Erinnerungen sowie das Übergabe-Protokoll beim Mieterwechsel. Nur mit Abo: Jahresabrechnung senden (in der App und als PDF), mehr als 2 Wohnungen, Belege, Vorauszahlungs-Empfehlung. Gesperrte Funktionen sind in der App mit einem Schloss gekennzeichnet.
 - **Preis für Vermieter** nach Anzahl der Wohnungen (Stufen). Es sind Endpreise; der Kauf wird über den App Store (Apple) bzw. Google Play abgerechnet, die gesetzliche Umsatzsteuer ist darin enthalten:
   - 1 bis 2 Wohnungen: 39 € pro Jahr oder 3,90 € pro Monat
   - 3 bis 5 Wohnungen: 69 € pro Jahr oder 6,90 € pro Monat
