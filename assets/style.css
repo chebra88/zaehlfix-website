@@ -232,3 +232,10 @@ section.alt .price,section.alt .card{background:var(--bg)}
 .pB .row.y .gift{position:absolute;top:-12px;right:14px}
 .pB .sub{font-size:14px;color:var(--mut);margin-top:-6px}
 @media (prefers-color-scheme:dark){.gift{color:#2a0800}}
+
+/* Hinweis „Bald am PC“ */
+.soon{display:flex;gap:16px;align-items:flex-start;margin-top:22px;padding:18px 22px;border-radius:var(--r);border:1px dashed color-mix(in srgb,var(--pri) 55%,transparent);background:color-mix(in srgb,var(--pri) 6%,var(--bg))}
+.soon b{font:700 18px Sora,sans-serif}
+.soon p{margin:4px 0 0;color:var(--mut)}
+.soon-b{flex:none;background:var(--pri);color:var(--onpri);font:700 13px Figtree,sans-serif;padding:4px 12px;border-radius:99px;margin-top:2px}
+@media (max-width:560px){.soon{flex-direction:column;gap:10px}}
