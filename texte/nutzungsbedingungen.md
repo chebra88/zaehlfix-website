@@ -17,7 +17,7 @@ Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsd
 - Für **Mieter** ist Zählfix immer kostenlos.
 - **Testphase für Vermieter:** 30 Tage kostenlos, ohne Angabe von Zahlungsdaten. Die Testphase endet von selbst und geht **nicht** automatisch in ein kostenpflichtiges Abo über.
 - In der Testphase sind enthalten: Haus einrichten, bis zu 2 Wohnungen, Mieter per QR-Code einladen, Zählerstände erfassen lassen, Abgaben-Checkliste und Erinnerungen. Nur mit Abo: Jahresabrechnung senden (in der App und als PDF), mehr als 2 Wohnungen, Belege, Übergabe-Protokoll, Vorauszahlungs-Empfehlung. Gesperrte Funktionen sind in der App mit einem Schloss gekennzeichnet.
-- **Preis für Vermieter** nach Anzahl der Wohnungen (Stufen), inkl. gesetzlicher Umsatzsteuer:
+- **Preis für Vermieter** nach Anzahl der Wohnungen (Stufen). Es sind Endpreise; der Kauf wird über den App Store (Apple) bzw. Google Play abgerechnet, die gesetzliche Umsatzsteuer ist darin enthalten:
   - 1 bis 2 Wohnungen: 39 € pro Jahr oder 3,90 € pro Monat
   - 3 bis 5 Wohnungen: 69 € pro Jahr oder 6,90 € pro Monat
   - 6 bis 10 Wohnungen: 119 € pro Jahr oder 11,90 € pro Monat
@@ -30,6 +30,8 @@ Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsd
 - **Nach der Testphase oder nach Ende eines Abos ohne Verlängerung (Lesemodus):** Der Vermieter sieht weiter alle Daten und kann sie herunterladen, aber nichts Neues anlegen, bearbeiten, erinnern oder Abrechnungen senden. Mieter können weiter ablesen; ihre Zählerstände werden gespeichert.
 - **Löschung:** Wird innerhalb von 12 Monaten nach Beginn des Lesemodus kein Abo abgeschlossen, werden das Konto des Vermieters und alle Daten des Hauses gelöscht, auch die Zählerstände der Mieter. Der Vermieter wird vorher in der App und per E-Mail gewarnt, 60, 30 und 7 Tage sowie 1 Tag vor der Löschung. Die Mieter des Hauses werden 30 Tage vorher in der App informiert und können ihre eigenen Daten vorher herunterladen.
 - Die Datenauskunft (eigene Daten herunterladen) ist immer kostenlos, auch im Lesemodus.
+
+- **Widerrufsrecht und Erstattung:** Abos werden über den App Store (Apple) bzw. Google Play gekauft. Vertragspartner für den Kauf und die Zahlung ist dann Apple bzw. Google; es gelten deren Regeln zu Widerruf und Erstattung. Eine Erstattung beantragen Sie bei Apple über reportaproblem.apple.com bzw. bei Google über Ihren Bestellverlauf in Google Play. Bei Fragen helfen wir gern: c.kalem.vertrieb@gmail.com.
 
 ## 5. Pflichten der Nutzer
 Nutzer geben nur zutreffende Daten ein, laden keine rechtswidrigen Inhalte hoch und fotografieren nur Zähler, keine Personen. Aushänge am Schwarzen Brett dürfen keine beleidigenden oder persönlichen Daten Dritter enthalten.
