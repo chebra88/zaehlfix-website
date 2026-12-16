@@ -22,6 +22,7 @@ Mieter erhalten Zugang über einen Einladungs-QR-Code ihres Vermieters. Zugangsd
   - 3 bis 5 Wohnungen: 69 € pro Jahr oder 6,90 € pro Monat
   - 6 bis 10 Wohnungen: 119 € pro Jahr oder 11,90 € pro Monat
   - 11 bis 18 Wohnungen: 199 € pro Jahr oder 19,90 € pro Monat
+  - ab 19 Wohnungen (Zählfix Unbegrenzt, ohne Obergrenze): 299 € pro Jahr oder 29,90 € pro Monat
 - Wer jährlich zahlt, bekommt 2 Monate geschenkt (12 Monate zum Preis von 10).
 - Maßgeblich ist die Summe der Wohnungen in allen Häusern des Vermieter-Kontos (z. B. Haus A mit 3 und Haus B mit 5 Wohnungen = 8 Wohnungen, Stufe 6 bis 10).
 - Steigt oder sinkt die Zahl der Wohnungen in eine andere Stufe, gilt der neue Preis ab der nächsten Verlängerung.

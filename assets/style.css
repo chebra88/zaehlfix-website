@@ -239,3 +239,4 @@ section.alt .price,section.alt .card{background:var(--bg)}
 .soon p{margin:4px 0 0;color:var(--mut)}
 .soon-b{flex:none;background:var(--pri);color:var(--onpri);font:700 13px Figtree,sans-serif;padding:4px 12px;border-radius:99px;margin-top:2px}
 @media (max-width:560px){.soon{flex-direction:column;gap:10px}}
+.more{margin:14px 0 0;text-align:center;color:var(--mut);font-size:15px}
