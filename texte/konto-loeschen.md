@@ -10,7 +10,7 @@ So löschen Sie Ihr Konto bei **Zählfix** (App für Zählerstände und Nebenkos
 Vorher können Sie unter **Meine Daten herunterladen** eine Kopie Ihrer Daten speichern. Vermieter können ihre Abrechnungen exportieren.
 
 ## Weg 2: per E-Mail
-Wenn Sie die App nicht mehr installiert haben, schreiben Sie eine E-Mail an **c.kalem.vertrieb@gmail.com** mit dem Betreff „Konto löschen“. Schreiben Sie bitte von der E-Mail-Adresse, mit der Sie bei Zählfix angemeldet sind, damit wir Sie zuordnen können. Wir löschen das Konto innerhalb von 30 Tagen und bestätigen es Ihnen per E-Mail.
+Wenn Sie die App nicht mehr installiert haben, schreiben Sie eine E-Mail an **kontakt@zaehlfix.de** mit dem Betreff „Konto löschen“. Schreiben Sie bitte von der E-Mail-Adresse, mit der Sie bei Zählfix angemeldet sind, damit wir Sie zuordnen können. Wir löschen das Konto innerhalb von 30 Tagen und bestätigen es Ihnen per E-Mail.
 
 ## Was gelöscht wird
 - **Mieter:** Ihr Konto, Name, E-Mail-Adresse, Ihre Zählerstände, Zählerfotos, Schadensmeldungen und Ihr Push-Token.

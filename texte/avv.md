@@ -8,7 +8,7 @@ Anlage zu den Nutzungsbedingungen von Zählfix, nach Art. 28 Abs. 3 DSGVO
 
 zwischen dem **Vermieter**, der Zählfix nutzt („Verantwortlicher“),
 
-und **Cetin Kalem, Zählfix, Am Klettenrain 14, 97204 Höchberg**, c.kalem.vertrieb@gmail.com („Auftragsverarbeiter“).
+und **Cetin Kalem, Zählfix, Am Klettenrain 14, 97204 Höchberg**, kontakt@zaehlfix.de („Auftragsverarbeiter“).
 
 Der Vertrag kommt zustande, wenn der Vermieter in der App beim Einrichten zustimmt. Eine Unterschrift ist nicht nötig (Art. 28 Abs. 9 DSGVO: elektronisches Format genügt).
 

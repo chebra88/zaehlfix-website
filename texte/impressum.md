@@ -11,7 +11,7 @@ Am Klettenrain 14
 Deutschland
 
 **Kontakt**
-E-Mail: c.kalem.vertrieb@gmail.com
+E-Mail: kontakt@zaehlfix.de
 Kontaktformular: in der App unter „Rechtliches & Daten“ → „Kontakt“
 
 **Verbraucherstreitbeilegung**

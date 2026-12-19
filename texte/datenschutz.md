@@ -5,7 +5,7 @@
 Stand: [Datum der Veröffentlichung]
 
 ## 1. Wer ist verantwortlich?
-Für die App Zählfix ist verantwortlich: Cetin Kalem, Am Klettenrain 14, 97204 Höchberg, E-Mail: c.kalem.vertrieb@gmail.com.
+Für die App Zählfix ist verantwortlich: Cetin Kalem, Am Klettenrain 14, 97204 Höchberg, E-Mail: kontakt@zaehlfix.de.
 
 Wichtig zur Rollenverteilung: Für die Daten der Mieter (Name, Wohnung, Zählerstände, Fotos, Meldungen) ist der jeweilige **Vermieter** verantwortlich, denn er erstellt damit seine Nebenkostenabrechnung. Zählfix verarbeitet diese Daten in seinem Auftrag (Auftragsverarbeitung nach Art. 28 DSGVO). Für Konto-, Abo- und Supportdaten der Vermieter ist Zählfix selbst verantwortlich.
 
@@ -35,6 +35,7 @@ Wir verwenden **keine Werbung, kein Tracking, keine Analyse-Tools und keine Cook
 - **Datensicherung:** Jede Nacht wird eine Sicherungskopie der Datenbank erstellt, mit AES-256 verschlüsselt und dann bei GitHub Inc. (USA) für 30 Tage abgelegt. Den Schlüssel hat nur Zählfix; GitHub kann die Daten nicht lesen. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert.
 - **Push-Dienst:** Apple Push Notification Service bzw. Firebase Cloud Messaging (Google), nur der Push-Token und der Mitteilungstext. Die Mitteilungen werden über den Dienst Expo (650 Industries Inc., USA) an Apple bzw. Google weitergeleitet. Google und Apple sind nach dem EU-US Data Privacy Framework zertifiziert; mit Expo gelten EU-Standardvertragsklauseln.
 - **E-Mail-Versand** (Anmelde-Codes, Abrechnung als PDF): Sendinblue SAS (Brevo), Paris, Frankreich, Server in der EU. Mit Brevo besteht ein Auftragsverarbeitungsvertrag. Die Messung von Öffnungen und Klicks ist bei Brevo ausgeschaltet; wir versenden keine Newsletter oder Werbe-E-Mails.
+- **E-Mail-Weiterleitung** für kontakt@zaehlfix.de: ImprovMX. Eingehende E-Mails werden auf Servern in Frankreich (AWS Paris) kurz zwischengespeichert, nach der Zustellung gelöscht und an unser Postfach bei Google (Gmail) weitergeleitet. Mit ImprovMX besteht ein Auftragsverarbeitungsvertrag mit Standardvertragsklauseln; eine Übermittlung in die USA ist möglich. Für Gmail gilt die Datenschutzerklärung von Google, Google ist unter dem EU-US Data Privacy Framework zertifiziert.
 - **App Store / Google Play** für Kauf und Abrechnung der Abos (eigene Datenschutzerklärungen von Apple und Google).
 
 ## 5. Wie lange wir speichern
