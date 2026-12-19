@@ -240,3 +240,21 @@ section.alt .price,section.alt .card{background:var(--bg)}
 .soon-b{flex:none;background:var(--pri);color:var(--onpri);font:700 13px Figtree,sans-serif;padding:4px 12px;border-radius:99px;margin-top:2px}
 @media (max-width:560px){.soon{flex-direction:column;gap:10px}}
 .more{margin:14px 0 0;text-align:center;color:var(--mut);font-size:15px}
+
+/* Messdienst-Vergleich (Rechner) */
+.cmpB{margin-top:-70px;position:relative;z-index:2;padding:0 0 10px}
+.cmpB .box{background:var(--bg);border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.18);padding:30px 34px;display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center;border:1px solid var(--line)}
+.cmpB h2{margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
+.cmpB .t p{color:var(--mut);margin:0}
+.rg{display:block;margin-top:18px;font-weight:700}.rg input{width:100%;accent-color:var(--pri);margin-top:8px;min-height:32px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc>div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column}
+.calc small{color:var(--mut);font-size:14px}.calc b{font:800 28px Sora,sans-serif}
+.calc .z{border:2px solid var(--pri)}
+.calc .s{grid-column:1/-1;background:color-mix(in srgb,var(--ok) 12%,var(--bg));border-color:color-mix(in srgb,var(--ok) 40%,transparent)}
+.calc .s b{color:var(--ok);font-size:36px}
+.prx{margin:18px 0 0;max-width:900px}
+.fn{font-size:13px;color:var(--mut);margin:10px 0 0;max-width:900px}
+@media (max-width:820px){.cmpB .box{grid-template-columns:1fr;padding:22px;gap:18px}}
+.cta .ea{max-width:640px;margin:0 auto 18px;font-size:16px}
+.cta .ea .soon-b{background:#fff;color:#0a4c56;margin-right:6px}
