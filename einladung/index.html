@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Einladung zu Zählfix</title>
+<meta name="description" content="Dein Vermieter hat dich zu Zählfix eingeladen. So verbindest du dich mit deiner Wohnung.">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0e7f8c">
+<link rel="preload" href="/assets/fonts/sora-latin-7.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=20261220a">
+<style>
+.ein{max-width:560px}
+.ein .code{display:flex;flex-direction:column;align-items:center;gap:12px;background:var(--card);border-radius:var(--r);padding:22px;margin:22px 0}
+.ein .code b{font-size:clamp(24px,7vw,32px);letter-spacing:.12em;font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--ink);word-break:break-all;text-align:center}
+.ein .code small{color:var(--mut)}
+.ein button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
+.ein .btn.line{border:2px solid var(--pri);color:var(--pri);background:transparent}
+.ein .btns{justify-content:center}
+.ein ol{padding-left:22px}
+.ein ol li{margin:10px 0}
+.ein .hinweis{background:var(--card);border-left:4px solid var(--pri);border-radius:10px;padding:12px 16px;margin:18px 0}
+.ein [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Zählfix Startseite"><img src="/assets/logo.svg" alt="" width="38" height="38"><b>Zähl<span>fix</span></b></a>
+  <nav class="nav" aria-label="Hauptmenü"><a class="opt" href="/#funktionen">Funktionen</a><a class="opt" href="/#preise">Preise</a><a href="/#fragen">Fragen</a></nav>
+</div></header>
+<main id="inhalt" class="doc ein">
+<h1>Du wurdest zu Zählfix eingeladen</h1>
+<p>Dein Vermieter nutzt Zählfix. Damit gibst du deine Zählerstände bequem per Handy ab und siehst deine Nebenkosten. Für Mieter ist die App kostenlos.</p>
+
+<div class="code" id="codebox" hidden>
+  <small>Dein Einladungs-Code</small>
+  <b id="code"></b>
+  <button type="button" class="btn pri" id="kopieren">Code kopieren</button>
+  <small id="kopiert" role="status" aria-live="polite"></small>
+</div>
+<p class="hinweis" id="ohnecode">Hier fehlt der Code. Bitte öffne den Link aus der Nachricht deines Vermieters noch einmal oder scanne seinen QR-Code mit der Handy-Kamera.</p>
+
+<h2>So geht es</h2>
+<ol>
+  <li><strong>Code kopieren</strong> (Knopf oben). So hast du ihn gleich parat.</li>
+  <li><strong>App laden:</strong>
+    <div class="btns" id="stores" style="justify-content:flex-start;margin-top:10px">
+      <a class="btn pri" id="ios" href="#" hidden>Im App Store laden</a>
+      <a class="btn pri" id="android" href="#" hidden>Bei Google Play laden</a>
+    </div>
+    <p class="hinweis" id="bald" hidden>Die App erscheint in Kürze im App Store und bei Google Play. Bis dahin bekommst du die Test-Version direkt von deinem Vermieter.</p>
+  </li>
+  <li><strong>Als Mieter anmelden:</strong> App öffnen, „Als Mieter anmelden“ tippen und deine E-Mail-Adresse eingeben. Du bekommst einen Code per E-Mail, ein Passwort brauchst du nicht.</li>
+  <li><strong>Wohnung verbinden:</strong> Auf „Einfügen“ und dann „Verbinden“ tippen. Fertig, deine Wohnung und deine Zähler sind eingetragen.</li>
+</ol>
+
+<div id="appteil" hidden>
+  <h2>App schon installiert?</h2>
+  <p>Dann öffnet dieser Knopf Zählfix und verbindet deine Wohnung automatisch.</p>
+  <div class="btns" style="justify-content:flex-start"><a class="btn line" id="oeffnen" href="#">In der App öffnen</a></div>
+</div>
+
+<p style="margin-top:32px;color:var(--mut);font-size:15px">Der Code ist 14 Tage gültig und funktioniert nur einmal. Er enthält keine persönlichen Daten. Fragen? Schreib uns an <a href="mailto:kontakt@zaehlfix.de">kontakt@zaehlfix.de</a>.</p>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Zählfix · Cetin Kalem, Höchberg</span>
+  <nav aria-label="Rechtliches"><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/nutzungsbedingungen/">Nutzungsbedingungen</a><a href="/avv/">AV-Vertrag</a><a href="/widerruf/">Widerruf</a><a href="/konto-loeschen/">Konto löschen</a><a href="/#kontakt">Kontakt</a></nav>
+</div></footer>
+<script>
+(function () {
+  // Sobald die App in den Stores ist, hier die Links eintragen. Leer = Hinweis „erscheint in Kürze“.
+  var STORE = {
+    ios: '',      // z. B. https://apps.apple.com/de/app/zaehlfix/id1234567890
+    android: ''   // z. B. https://play.google.com/store/apps/details?id=de.zaehlfix.app
+  };
+
+  var raw = new URLSearchParams(location.search).get('code') || '';
+  var code = raw.replace(/[\s-]/g, '').toUpperCase();
+  var ok = /^[A-Z0-9]{12}$/.test(code);
+  var $ = function (id) { return document.getElementById(id); };
+
+  if (ok) {
+    $('code').textContent = code;
+    $('codebox').hidden = false;
+    $('ohnecode').hidden = true;
+    $('appteil').hidden = false;
+    $('oeffnen').href = 'zaehlfix://einladung?code=' + code;
+    $('kopieren').addEventListener('click', function () {
+      var done = function () { $('kopiert').textContent = 'Kopiert. Jetzt in der App auf „Einfügen“ tippen.'; };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(done, function () { $('kopiert').textContent = 'Bitte den Code oben gedrückt halten und kopieren.'; });
+      } else {
+        $('kopiert').textContent = 'Bitte den Code oben gedrückt halten und kopieren.';
+      }
+    });
+  }
+
+  var ua = navigator.userAgent || '';
+  var isIos = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/.test(ua);
+  var any = false;
+  if (STORE.ios && !isAndroid) { $('ios').href = STORE.ios; $('ios').hidden = false; any = true; }
+  if (STORE.android && !isIos) { $('android').href = STORE.android; $('android').hidden = false; any = true; }
+  if (!any) { $('bald').hidden = false; $('stores').hidden = true; }
+})();
+</script>
+</body>
+</html>
