@@ -265,11 +265,8 @@ section.alt .price,section.alt .card{background:var(--bg)}
 .vgl th,.vgl td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:middle}
 .vgl thead th{border-top:0;font:700 16px Sora,sans-serif;text-align:center;padding:12px 8px;background:color-mix(in srgb,var(--pri) 8%,var(--card))}
 .vgl thead th small{display:block;font:500 12px Figtree,sans-serif;color:var(--mut);margin-top:2px}
-.vgl thead th.vhl{background:var(--pri);color:var(--onpri)}
-.vgl thead th.vhl small{color:var(--onpri);opacity:.85}
 .vgl tbody th{text-align:left;font-weight:500}
 .vgl td{text-align:center;width:22%}
-.vgl td:nth-child(3){background:color-mix(in srgb,var(--pri) 5%,transparent)}
 .vgl tr.wz td{font-size:14px;font-weight:600;color:var(--ink)}
 .vgl .ja,.vgl .nein{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-weight:800;font-size:15px;line-height:1}
 .vgl .ja{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}
@@ -286,3 +283,16 @@ section.alt .price,section.alt .card{background:var(--bg)}
   .vgl tr.wz td{font-size:12px}
   .vgl .ja,.vgl .nein{width:22px;height:22px;font-size:13px}
 }
+/* Spalte zum Anklicken hervorheben */
+.vgl thead th:not(:first-child){padding:0}
+.vgl thead button{all:unset;box-sizing:border-box;display:block;width:100%;padding:12px 8px;cursor:pointer;text-align:center;font:700 16px Sora,sans-serif;color:var(--ink);transition:background .15s,color .15s}
+.vgl thead button:hover{background:color-mix(in srgb,var(--pri) 14%,transparent)}
+.vgl thead button:focus-visible{outline:3px solid var(--pri);outline-offset:-3px}
+.vgl thead button[aria-pressed="true"]{background:var(--pri);color:var(--onpri)}
+.vgl thead button[aria-pressed="true"] small{color:var(--onpri);opacity:.9}
+.vgl tbody td{cursor:pointer;transition:background .15s}
+.vgl[data-sel="2"] tr>:nth-child(2),.vgl[data-sel="3"] tr>:nth-child(3),.vgl[data-sel="4"] tr>:nth-child(4){background:color-mix(in srgb,var(--pri) 11%,transparent);box-shadow:inset 2px 0 0 var(--pri),inset -2px 0 0 var(--pri)}
+.vgl[data-sel="2"] tbody tr:last-child>:nth-child(2),.vgl[data-sel="3"] tbody tr:last-child>:nth-child(3),.vgl[data-sel="4"] tbody tr:last-child>:nth-child(4){box-shadow:inset 2px 0 0 var(--pri),inset -2px 0 0 var(--pri),inset 0 -2px 0 var(--pri)}
+.vgl[data-sel] thead th{background-clip:padding-box}
+.vgl-tip{font-size:13px;color:var(--mut);margin:-6px 0 12px!important}
+@media (max-width:600px){.vgl thead button{font-size:12.5px;padding:10px 2px;hyphens:manual}}
