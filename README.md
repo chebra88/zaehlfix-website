@@ -7,3 +7,4 @@ Statische Website ohne Baukasten und ohne Plugins: Startseite, Impressum, Datens
 - Schriften liegen lokal in `assets/fonts/` (SIL Open Font License, siehe OFL.txt). Keine Cookies, kein Tracking, keine fremden Server.
 - Die App verlinkt fest auf /impressum, /datenschutz, /nutzungsbedingungen, /avv und /konto-loeschen. Diese Adressen nicht umbenennen.
 - `CNAME` enthält die Domain für GitHub Pages.
+- `einladung/`: Seite hinter dem Einladungs-Link aus der App (`/einladung/?code=…`). Zeigt den Code mit „Code kopieren“, die Store-Knöpfe und „In der App öffnen“. Die Store-Links stehen oben im Skript der Seite (`STORE`); solange sie leer sind, erscheint „Die App erscheint in Kürze“. Die App verlinkt fest auf diese Adresse, nicht umbenennen.
