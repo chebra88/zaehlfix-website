@@ -12,7 +12,6 @@ Deutschland
 
 **Kontakt**
 E-Mail: kontakt@zaehlfix.de
-Kontaktformular: in der App unter „Rechtliches & Daten“ → „Kontakt“
 
 **Verbraucherstreitbeilegung**
 Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.

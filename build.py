@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-STAND = "Dezember 2026"
+STAND = "Januar 2027"
 
 PAGES = [
     # (Quelle, Ordner = Adresse auf der Website, Seitentitel)
