@@ -2,7 +2,7 @@
 
 **ENTWURF – vor Veröffentlichung prüfen lassen**
 
-Version 1 · Stand: [Datum der Veröffentlichung]
+Version 2 · Stand: [Datum der Veröffentlichung]
 
 Anlage zu den Nutzungsbedingungen von Zählfix, nach Art. 28 Abs. 3 DSGVO
 
@@ -20,7 +20,7 @@ Der Vertrag kommt zustande, wenn der Vermieter in der App beim Einrichten zustim
 - **Zweck:** Erfassung von Verbrauchswerten, Verteilung der Betriebs- und Heizkosten, Erstellung und Zustellung der Abrechnung, Kommunikation zwischen Vermieter und Mieter (Erinnerungen, Schadensmeldungen, Schwarzes Brett).
 - **Art der Verarbeitung:** Speichern, Anzeigen, Berechnen, Übermitteln an den Mieter, Löschen.
 - **Betroffene Personen:** Mieter und Mitbewohner der Wohnungen des Vermieters.
-- **Datenarten:** Name, E-Mail-Adresse, Wohnung (Lage, Fläche, Personenzahl, Einzugsdatum), Vorauszahlungen, Zählerstände und Zählerfotos, Kostenanteile und Abrechnungen, Schadensmeldungen mit Fotos, Push-Token (nur mit Einwilligung des Mieters).
+- **Datenarten:** Name, E-Mail-Adresse, Wohnung (Lage, Fläche, Personenzahl, Einzugsdatum), Vorauszahlungen, Zählerstände und Zählerfotos, Kostenanteile und Abrechnungen, Übergabe-Protokolle mit Namen und Zählerständen, Schadensmeldungen mit Fotos, Aushänge, technische Daten der Anmeldung (z. B. IP-Adresse), Push-Token (nur mit Einwilligung des Mieters).
 - Besondere Kategorien von Daten (Art. 9 DSGVO) werden nicht verarbeitet. Der Vermieter lädt keine Fotos hoch, auf denen Personen zu erkennen sind.
 
 ## 3. Weisungen
@@ -64,13 +64,13 @@ Zählfix stellt dem Vermieter auf Anfrage alle Informationen zur Verfügung, die
 | Bereich | Maßnahme |
 | --- | --- |
 | Zutritt zu Servern | Rechenzentren der Unterauftragsverarbeiter (AWS Frankfurt) mit eigener Zutrittskontrolle und Zertifizierung |
-| Zugang zum System | Anmeldung nur mit Einmal-Code per E-Mail, keine Passwörter; Begrenzung der Anmeldeversuche; Betreiber-Konten (GitHub, Supabase) mit Zwei-Faktor-Anmeldung |
+| Zugang zum System | Anmeldung nur mit Einmal-Code per E-Mail, keine Passwörter; Begrenzung der Anmeldeversuche; Schutz vor automatischen Anfragen (Cloudflare Turnstile); Betreiber-Konten (GitHub, Supabase) mit Zwei-Faktor-Anmeldung |
 | Zugriff auf Daten | Zugriffsregeln direkt in der Datenbank (Row Level Security): Vermieter sehen nur ihre Häuser, Mieter nur ihre Wohnung. Fotos in privatem Speicher, nur mit zeitlich begrenztem Link abrufbar |
 | Weitergabe | Verschlüsselte Übertragung (TLS) zwischen App und Server; QR-Einladungen enthalten keine Personendaten, nur einen einmal nutzbaren Schlüssel mit 14 Tagen Gültigkeit |
 | Eingabekontrolle | Jeder Zählerstand speichert, wer ihn eingetragen hat und wann; Mieter können nur Werte des laufenden Monats ändern |
-| Verfügbarkeit | Nächtliche Sicherung der Datenbank, vor dem Ablegen mit AES-256 verschlüsselt (Schlüssel nur beim Betreiber), 30 Tage aufbewahrt; Speicherung der Live-Daten in der EU |
+| Verfügbarkeit | Nächtliche Sicherung der Datenbank (ohne Fotodateien), vor dem Ablegen mit AES-256 verschlüsselt (Schlüssel nur beim Betreiber), 30 Tage aufbewahrt; Speicherung der Live-Daten in der EU |
 | Trennung | Daten verschiedener Vermieter liegen logisch getrennt und sind über die Zugriffsregeln voneinander abgeschirmt |
-| Datensparsamkeit | Kein Tracking, keine Werbung, keine Analyse-Dienste; Server-Protokolle nach 7 Tagen gelöscht |
+| Datensparsamkeit | Kein Tracking, keine Werbung, keine Analyse-Dienste; Server-Protokolle nach höchstens 7 Tagen gelöscht |
 | Überprüfung | Sicherheitsprüfung bei jeder Änderung der Datenbank-Regeln; Sicherheitshinweise des Hosting-Anbieters werden regelmäßig geprüft |
 
 ## Anlage 2: Unterauftragsverarbeiter
@@ -78,10 +78,13 @@ Zählfix stellt dem Vermieter auf Anfrage alle Informationen zur Verfügung, die
 | Anbieter | Aufgabe | Ort der Daten | Grundlage für Drittland |
 | --- | --- | --- | --- |
 | Supabase Inc., USA | Datenbank, Anmeldung, Fotospeicher | Frankfurt am Main (AWS eu-central-1) | EU-Standardvertragsklauseln (Zugriff aus den USA möglich) |
-| Sendinblue SAS (Brevo), Frankreich | Versand der Anmelde-Codes und Abrechnungs-E-Mails | EU | nicht nötig |
-| Google Ireland Ltd. / Google LLC (Firebase Cloud Messaging) | Push-Erinnerungen auf Android | EU/USA | EU-US Data Privacy Framework |
-| Apple Distribution International Ltd. (Apple Push Notification Service) | Push-Erinnerungen auf iPhone | EU/USA | EU-US Data Privacy Framework |
-| 650 Industries Inc. (Expo), USA | Weiterleitung der Push-Mitteilungen an Apple und Google | USA | EU-Standardvertragsklauseln |
+| Brevo SAS, Frankreich | Versand der Anmelde-Codes per E-Mail | EU | nicht nötig |
+| Cloudflare Inc., USA (Turnstile) | Sicherheitsprüfung bei der Anmeldung (IP-Adresse, technische Gerätemerkmale) | weltweit, auch USA | EU-US Data Privacy Framework |
+| Google Ireland Ltd. / Google LLC (Firebase Cloud Messaging) | Push-Mitteilungen auf Android | EU/USA | EU-US Data Privacy Framework |
+| Apple Distribution International Ltd. (Apple Push Notification Service) | Push-Mitteilungen auf iPhone | EU/USA | EU-US Data Privacy Framework |
+| 650 Industries Inc. (Expo), USA | Weiterleitung der Push-Mitteilungen an Apple und Google | USA | EU-US Data Privacy Framework |
 | GitHub Inc., USA | Aufbewahrung der nächtlichen Datensicherung (30 Tage) | USA | EU-US Data Privacy Framework; die Sicherung ist vorher verschlüsselt, GitHub hat keinen Schlüssel |
 
-Push-Dienste erhalten nur den Push-Token und den Text der Erinnerung, keine Zählerstände.
+Push-Dienste erhalten den Push-Token und den Text der Mitteilung. Der Text kann den Inhalt eines Aushangs, die Bezeichnung einer Wohnung oder den Anfang einer Schadensmeldung enthalten, aber keine Zählerstände und keine Beträge.
+
+Für die Prüfung des Abos setzt Zählfix den Dienst RevenueCat Inc. (USA) ein. Er erhält nur Daten zum Abo des Vermieters und keine Mieterdaten. Er ist deshalb kein Unterauftragsverarbeiter nach diesem Vertrag und steht in der Datenschutzerklärung.
