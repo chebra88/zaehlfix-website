@@ -44,7 +44,20 @@
 </div>
 <p class="hinweis" id="ohnecode">Hier fehlt der Code. Bitte öffne den Link aus der Nachricht deines Vermieters noch einmal oder scanne seinen QR-Code mit der Handy-Kamera.</p>
 
-<h2>So geht es</h2>
+<div id="bald-android" hidden>
+  <h2>Android: direkt im Browser</h2>
+  <p>Die Android-App folgt später. Bis dahin gibst du deine Zählerstände hier im Browser ab, ohne etwas zu installieren.</p>
+  <ol>
+    <li>Tippe auf „Im Browser weitermachen“ und dann auf „Als Mieter anmelden“.</li>
+    <li>Gib deine E-Mail-Adresse ein. Du bekommst einen Code per E-Mail, ein Passwort brauchst du nicht.</li>
+    <li>Fertig: Deine Wohnung wird automatisch verbunden.</li>
+  </ol>
+  <div class="btns" style="justify-content:flex-start"><a class="btn pri" id="browser" href="https://app.zaehlfix.de/">Im Browser weitermachen</a></div>
+  <p>Speichere die Seite danach als Lesezeichen, dann findest du sie jeden Monat wieder. Dein Konto gilt später auch in der App.</p>
+</div>
+
+<div id="appweg">
+<h2 id="appweg-titel">So geht es</h2>
 <ol>
   <li><strong>Code kopieren</strong> (Knopf oben). So hast du ihn gleich parat.</li>
   <li><strong>App laden:</strong>
@@ -53,11 +66,11 @@
       <a class="btn pri" id="android" href="#" hidden>Bei Google Play laden</a>
     </div>
     <p class="hinweis" id="bald-ios" hidden>Für iPhone erscheint die App in Kürze im App Store.</p>
-    <p class="hinweis" id="bald-android" hidden>Die Android-App folgt später. Bitte sag deinem Vermieter kurz Bescheid, dass du ein Android-Handy hast.</p>
   </li>
   <li><strong>Als Mieter anmelden:</strong> App öffnen, „Als Mieter anmelden“ tippen und deine E-Mail-Adresse eingeben. Du bekommst einen Code per E-Mail, ein Passwort brauchst du nicht.</li>
   <li><strong>Wohnung verbinden:</strong> Auf „Einfügen“ und dann „Verbinden“ tippen. Fertig, deine Wohnung und deine Zähler sind eingetragen.</li>
 </ol>
+</div>
 
 <div id="appteil" hidden>
   <h2>App schon installiert?</h2>
@@ -85,6 +98,8 @@
   var $ = function (id) { return document.getElementById(id); };
 
   if (ok) {
+    // Browser-Version für Mieter: der Code wird nach der Anmeldung automatisch eingelöst
+    $('browser').href = 'https://app.zaehlfix.de/einladung?code=' + code;
     $('code').textContent = code;
     $('codebox').hidden = false;
     $('ohnecode').hidden = true;
@@ -108,6 +123,11 @@
   }
   if (!isIos) {
     if (STORE.android) { $('android').href = STORE.android; $('android').hidden = false; } else $('bald-android').hidden = false;
+  }
+  // Ohne Android-App im Store: auf Android nur den Weg über den Browser zeigen, am PC beide
+  if (!STORE.android && !isIos) {
+    if (isAndroid) { $('appweg').hidden = true; $('appteil').hidden = true; }
+    else $('appweg-titel').textContent = 'iPhone: mit der App';
   }
 })();
 </script>

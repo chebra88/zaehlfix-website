@@ -79,7 +79,7 @@ Zählfix stellt dem Vermieter auf Anfrage alle Informationen zur Verfügung, die
 | --- | --- | --- | --- |
 | Supabase Inc., USA | Datenbank, Anmeldung, Fotospeicher | Frankfurt am Main (AWS eu-central-1) | EU-Standardvertragsklauseln (Zugriff aus den USA möglich) |
 | Brevo SAS, Frankreich | Versand der Anmelde-Codes per E-Mail | EU | nicht nötig |
-| Cloudflare Inc., USA (Turnstile) | Sicherheitsprüfung bei der Anmeldung (IP-Adresse, technische Gerätemerkmale) | weltweit, auch USA | EU-US Data Privacy Framework |
+| Cloudflare Inc., USA | Sicherheitsprüfung bei der Anmeldung (Turnstile) und Auslieferung der Browser-Version für Mieter (IP-Adresse, technische Gerätemerkmale) | weltweit, auch USA | EU-US Data Privacy Framework |
 | Google Ireland Ltd. / Google LLC (Firebase Cloud Messaging) | Push-Mitteilungen auf Android | EU/USA | EU-US Data Privacy Framework |
 | Apple Distribution International Ltd. (Apple Push Notification Service) | Push-Mitteilungen auf iPhone | EU/USA | EU-US Data Privacy Framework |
 | 650 Industries Inc. (Expo), USA | Weiterleitung der Push-Mitteilungen an Apple und Google | USA | EU-US Data Privacy Framework |
