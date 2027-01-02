@@ -52,7 +52,8 @@
       <a class="btn pri" id="ios" href="#" hidden>Im App Store laden</a>
       <a class="btn pri" id="android" href="#" hidden>Bei Google Play laden</a>
     </div>
-    <p class="hinweis" id="bald" hidden>Die App erscheint in Kürze im App Store und bei Google Play. Bis dahin bekommst du die Test-Version direkt von deinem Vermieter.</p>
+    <p class="hinweis" id="bald-ios" hidden>Für iPhone erscheint die App in Kürze im App Store.</p>
+    <p class="hinweis" id="bald-android" hidden>Die Android-App folgt später. Bitte sag deinem Vermieter kurz Bescheid, dass du ein Android-Handy hast.</p>
   </li>
   <li><strong>Als Mieter anmelden:</strong> App öffnen, „Als Mieter anmelden“ tippen und deine E-Mail-Adresse eingeben. Du bekommst einen Code per E-Mail, ein Passwort brauchst du nicht.</li>
   <li><strong>Wohnung verbinden:</strong> Auf „Einfügen“ und dann „Verbinden“ tippen. Fertig, deine Wohnung und deine Zähler sind eingetragen.</li>
@@ -72,7 +73,7 @@
 </div></footer>
 <script>
 (function () {
-  // Sobald die App in den Stores ist, hier die Links eintragen. Leer = Hinweis „erscheint in Kürze“.
+  // Sobald die App in den Stores ist, hier die Links eintragen. Leer = Hinweis (iPhone „in Kürze“, Android „folgt später“).
   var STORE = {
     ios: '',      // z. B. https://apps.apple.com/de/app/zaehlfix/id1234567890
     android: ''   // z. B. https://play.google.com/store/apps/details?id=de.zaehlfix.app
@@ -102,10 +103,12 @@
   var ua = navigator.userAgent || '';
   var isIos = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/.test(ua);
-  var any = false;
-  if (STORE.ios && !isAndroid) { $('ios').href = STORE.ios; $('ios').hidden = false; any = true; }
-  if (STORE.android && !isIos) { $('android').href = STORE.android; $('android').hidden = false; any = true; }
-  if (!any) { $('bald').hidden = false; $('stores').hidden = true; }
+  if (!isAndroid) {
+    if (STORE.ios) { $('ios').href = STORE.ios; $('ios').hidden = false; } else $('bald-ios').hidden = false;
+  }
+  if (!isIos) {
+    if (STORE.android) { $('android').href = STORE.android; $('android').hidden = false; } else $('bald-android').hidden = false;
+  }
 })();
 </script>
 </body>
